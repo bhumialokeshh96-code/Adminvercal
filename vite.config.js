@@ -3,11 +3,11 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/admin/',
+  base: '/', // ← '/admin/' se '/' karo
   server: {
     proxy: {
       '/api': {
-        target: 'https://smspaisabackend.onrender.com',
+        target: 'https://smspaisav8.onrender.com',
         changeOrigin: true,
       }
     }
